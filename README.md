@@ -14,6 +14,10 @@
 
 CampusVoice AI is a smart platform that enables students to submit complaints, suggestions, and queries while helping college management resolve issues efficiently using Artificial Intelligence.
 
+<p align="center">
+  <img src="banner.png" width="100%">
+</p>
+
 ---
 
 ## 🌐 Live Demo
