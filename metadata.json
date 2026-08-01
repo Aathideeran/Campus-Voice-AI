@@ -1,0 +1,6 @@
+{
+  "name": "CampusVoice AI",
+  "description": "Intelligent Student Grievance, Query & Suggestion Management System powered by Google Gemini 3.5",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

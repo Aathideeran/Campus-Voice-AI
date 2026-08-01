@@ -1,0 +1,111 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "App user document containing role-based information",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "name": { "type": "string" },
+        "role": { "type": "string", "enum": ["Student", "Staff", "Class Advisor", "HOD", "Principal", "Founder", "Super Admin"] },
+        "department": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["uid", "email", "name", "role"]
+    },
+    "Report": {
+      "title": "Report",
+      "description": "Student complaint, suggestion, or query",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "type": { "type": "string", "enum": ["Complaint", "Suggestion", "Query"] },
+        "category": { "type": "string" },
+        "department": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "isAnonymous": { "type": "boolean" },
+        "location": { "type": "string" },
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "authorEmail": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "status": { "type": "string", "enum": ["Pending", "Assigned", "Under Review", "In Progress", "Resolved", "Closed", "Rejected"] },
+        "priority": { "type": "string", "enum": ["Critical", "High", "Medium", "Low"] },
+        "supportersCount": { "type": "number" },
+        "assignedStaffId": { "type": "string" },
+        "assignedStaffName": { "type": "string" },
+        "currentEscalationLevel": { "type": "number" }
+      },
+      "required": ["id", "title", "description", "type", "category", "department", "isAnonymous", "authorId", "createdAt", "status", "priority", "supportersCount"]
+    },
+    "Reply": {
+      "title": "Reply",
+      "description": "Comments or communications on a report",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "reportId": { "type": "string" },
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "authorRole": { "type": "string" },
+        "text": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "isInternal": { "type": "boolean" }
+      },
+      "required": ["id", "reportId", "authorId", "authorName", "authorRole", "text", "createdAt"]
+    },
+    "Vote": {
+      "title": "Vote",
+      "description": "Upvote/support cast by a student on an issue",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "reportId": { "type": "string" },
+        "userId": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "reportId", "userId", "createdAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "In-app message regarding updates",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "text": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "isRead": { "type": "boolean" },
+        "reportId": { "type": "string" }
+      },
+      "required": ["id", "userId", "title", "text", "createdAt", "isRead"]
+    },
+    "ActivityLog": {
+      "title": "ActivityLog",
+      "description": "Log of actions taken inside the system",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "actorId": { "type": "string" },
+        "actorName": { "type": "string" },
+        "action": { "type": "string" },
+        "targetId": { "type": "string" },
+        "details": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "actorId", "actorName", "action", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": { "schema": "User", "description": "User account documents" },
+    "/reports/{reportId}": { "schema": "Report", "description": "Complaint, suggestions and queries" },
+    "/reports/{reportId}/replies/{replyId}": { "schema": "Reply", "description": "Replies nested under individual reports" },
+    "/reports/{reportId}/votes/{voteId}": { "schema": "Vote", "description": "Votes of support for a report" },
+    "/notifications/{notificationId}": { "schema": "Notification", "description": "System alerts and notifications" },
+    "/activityLogs/{logId}": { "schema": "ActivityLog", "description": "Audit trails for actions" }
+  }
+}
