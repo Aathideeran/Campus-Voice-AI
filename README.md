@@ -1,8 +1,8 @@
 # 🎓 CampusVoice AI
 
-> **AI-Powered Student Grievance, Query & Suggestion Management System**
+> AI-Powered Student Grievance, Query & Suggestion Management System
 
-CampusVoice AI is an intelligent platform that bridges the communication gap between students and college management. It enables students to submit complaints, suggestions, and queries while AI automatically classifies, prioritizes, and routes them to the appropriate authority.
+CampusVoice AI is a smart platform that enables students to submit complaints, suggestions, and queries while helping college management resolve issues efficiently using Artificial Intelligence.
 
 ---
 
@@ -14,101 +14,89 @@ CampusVoice AI is an intelligent platform that bridges the communication gap bet
 
 ## 🚀 Features
 
-### 👨‍🎓 Student Portal
-- Secure Login & Authentication
-- Submit Complaints
-- Submit Suggestions
-- Submit Queries
-- Track Submission Status
-- Receive Notifications
-- Student Profile
+### Student Portal
+- Secure Authentication
+- Complaint Submission
+- Suggestions
+- Queries
+- Profile Management
+- Track Complaint Status
+- Notifications
 
-### 👨‍💼 Management Portal
+### Management Portal
 - Staff Dashboard
 - HOD Dashboard
 - Principal Dashboard
 - Founder Dashboard
-- View & Manage Reports
-- AI-generated Insights
+- Complaint Management
+- Analytics
 
-### 🤖 AI Features
-- Smart Complaint Classification
-- Automatic Category Detection
-- Duplicate Report Detection
+### AI Features
+- Smart Complaint Categorization
+- Duplicate Detection
 - Intelligent Prioritization
 - AI Summary Generation
-- Management Analytics
+- Management Insights
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠 Tech Stack
 
-| Technology | Used |
-|------------|------|
-| Frontend | React / TypeScript |
-| Backend | Firebase |
-| Database | Cloud Firestore |
-| Authentication | Firebase Authentication |
-| AI | Google Gemini API |
-| Hosting | Google Cloud Run |
+| Technology | Description |
+|------------|-------------|
+| React | Frontend |
+| TypeScript | Programming Language |
+| Firebase | Backend |
+| Firestore | Database |
+| Gemini AI | Artificial Intelligence |
+| Google Cloud Run | Deployment |
 
 ---
 
-# 📸 Screenshots
+## 📸 Screenshots
 
-## AI Dashboard
+### AI Dashboard
+
 ![AI Dashboard](screenshots/CV-AI%20interface.png)
 
-## Teacher Interface
-![Teacher Interface](screenshots/Teacher%20interface.png)
+### Teacher Dashboard
 
-## Founder Interface
-![Founder Interface](screenshots/founder%20interface.png)
+![Teacher Dashboard](screenshots/Teacher%20interface.png)
 
-## Student Profile
+### Founder Dashboard
+
+![Founder Dashboard](screenshots/founder%20interface.png)
+
+### Student Profile
+
 ![Student Profile](screenshots/student%20profile.png)
 
 ---
 
 ## 🎯 User Roles
 
-- 👨‍🎓 Student
-- 👨‍🏫 Staff
-- 🎓 HOD
-- 🏫 Principal
-- 👔 Founder
-- ⚙️ Administrator
+- Student
+- Staff
+- HOD
+- Principal
+- Founder
+- Administrator
 
 ---
 
-## 📂 Project Structure
+## 🔒 Security
 
-```
-src/
-assets/
-screenshots/
-README.md
-package.json
-firebase.json
-```
-
----
-
-## 🔐 Security
-
-- Role-Based Access Control
 - Firebase Authentication
-- Fire store Security Rules
-- Secure Cloud Database
+- Role-Based Access Control
+- Firestore Security Rules
 
 ---
 
-## 🔮 Future Enhancements
+## 🚀 Future Scope
 
-- Voice-based Complaint Submission
-- Regional Language Support
-- AI Chat Assistant
-- ERP/LMS Integration
+- AI Chatbot
+- ERP Integration
+- Voice Complaint Submission
 - Predictive Analytics
 - Multi-College Support
 
@@ -116,16 +104,8 @@ firebase.json
 
 ## 👨‍💻 Developer
 
-**Aathi Deeran**
+**Aathideeran**
 
 ---
 
-## ⭐ Support
-
-If you like this project, consider giving it a ⭐ on GitHub!
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
+⭐ If you like this project, don't forget to star this repository.
