@@ -1,6 +1,16 @@
 # 🎓 CampusVoice AI
 
 > AI-Powered Student Grievance, Query & Suggestion Management System
+>
+> ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
+
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase)
+
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge)
+
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud)
 
 CampusVoice AI is a smart platform that enables students to submit complaints, suggestions, and queries while helping college management resolve issues efficiently using Artificial Intelligence.
 
